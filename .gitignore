@@ -1,0 +1,6 @@
+# Remark: .gitignore is executed from top to bottom, and later commands override earlier ones
+
+# Ignore macOS system files
+.DS_Store 
+.vscode/
+.idea/
